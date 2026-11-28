@@ -10,11 +10,11 @@
       <stop offset="0%" stop-color="#140c11"/>
       <stop offset="100%" stop-color="#090a0f"/>
     </linearGradient>
-    <!-- 3. Retro 2000s / WinXP gradient (Aski-Online & AI) -->
-    <linearGradient id="c3-bar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1e40af"/>
-      <stop offset="100%" stop-color="#3b82f6"/>
-    </linearGradient>
+    <!-- 3. E2EE / AppSec gradient (NoI::Null & SecDeck) -->
+    <radialGradient id="c3-bg" cx="50%" cy="35%" r="72%">
+      <stop offset="0%" stop-color="#221942"/>
+      <stop offset="100%" stop-color="#090b12"/>
+    </radialGradient>
     <!-- 4. RPG Fantasy gradient (RtCoD Mods) -->
     <radialGradient id="c4-bg" cx="50%" cy="35%" r="70%">
       <stop offset="0%" stop-color="#132e24"/>
@@ -95,31 +95,34 @@
   </g>
 
   <!-- ======================================================== -->
-  <!-- CARD 3: RETRO 2000s / AI (Aski-Online & PromptForge)     -->
+  <!-- CARD 3: E2EE / APPSEC (NoI::Null & SecDeck)              -->
   <!-- ======================================================== -->
   <g transform="translate(608, 16)">
-    <rect width="280" height="308" rx="12" fill="#101829" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="1.5"/>
-    <!-- Classic WinXP / ICQ retro window -->
-    <rect x="18" y="22" width="244" height="168" rx="6" fill="#e5e7eb" stroke="#1d4ed8" stroke-width="2"/>
-    <rect x="18" y="22" width="244" height="24" rx="5" fill="url(#c3-bar)"/>
-    <text x="28" y="38" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#ffffff">✿ Aski-Online // 2004</text>
-    <rect x="242" y="27" width="14" height="14" rx="2" fill="#ef4444"/>
-    <text x="249" y="37" text-anchor="middle" font-family="monospace" font-size="10" fill="#fff">×</text>
-    <!-- Chat bubbles -->
-    <g transform="translate(28, 62)" font-family="ui-monospace, monospace" font-size="10.5">
-      <rect x="0" y="0" width="166" height="28" rx="4" fill="#ffffff" stroke="#9ca3af"/>
-      <text x="8" y="18" fill="#1e293b">&lt;AI&gt; Uh-oh! Ready to ship?</text>
-      <rect x="52" y="38" width="172" height="28" rx="4" fill="#dbeafe" stroke="#60a5fa"/>
-      <text x="60" y="56" fill="#1e3a8a">&lt;You&gt; Deploy skills now!</text>
-      <rect x="0" y="78" width="224" height="30" rx="4" fill="#0f172a"/>
-      <text x="10" y="97" fill="#a6e3a1">PromptForge: 4 agents synced</text>
+    <rect width="280" height="308" rx="12" fill="url(#c3-bg)" stroke="#8b7cf6" stroke-opacity="0.52" stroke-width="1.5"/>
+    <!-- Mini NoI::Null + X-Ray Inspector Window -->
+    <rect x="16" y="20" width="248" height="172" rx="8" fill="#0d0f17" stroke="#8b7cf6" stroke-opacity="0.32"/>
+    <rect x="16" y="20" width="248" height="24" rx="8" fill="#141726"/>
+    <text x="26" y="36" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#c4bcff">◈ NoI::Null</text>
+    <rect x="196" y="25" width="58" height="14" rx="4" fill="#8b7cf6" fill-opacity="0.22" stroke="#8b7cf6" stroke-opacity="0.5"/>
+    <text x="225" y="35" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#c4bcff">X-RAY ON</text>
+    <!-- Encrypted chat & live wire packet -->
+    <g transform="translate(26, 56)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+      <rect x="0" y="0" width="164" height="24" rx="5" fill="#181c2c" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="8" y="15.5" font-size="9.5" fill="#e4e6f8">[ROOT] <tspan fill="#5ce68a">NOI1-cap ✓</tspan></text>
+      <rect x="44" y="30" width="184" height="24" rx="5" fill="#8b7cf6" fill-opacity="0.18" stroke="#8b7cf6" stroke-opacity="0.45"/>
+      <text x="52" y="45.5" font-size="9.5" fill="#edf0f7">You · E2EE sealed ✓</text>
+      <!-- X-Ray Wire Telemetry Box -->
+      <rect x="0" y="64" width="228" height="60" rx="5" fill="#090b10" stroke="#5ce68a" stroke-opacity="0.35"/>
+      <text x="8" y="79" font-size="9" font-weight="700" fill="#5ce68a">[OUT] 524B · XChaCha20</text>
+      <text x="8" y="95" font-size="8.5" fill="#9aa3ba">ct=Pfp+CRhMUVIM0l8TdQ34...</text>
+      <text x="8" y="112" font-size="8.5" fill="#f5c97b">Ed25519 ✓ · ReplayGuard ON</text>
     </g>
     <!-- Text -->
     <g transform="translate(18, 224)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-      <text y="0" font-size="10.5" font-weight="700" fill="#60a5fa">03 · RETRO / AI AGENTS</text>
-      <text y="24" font-size="18" font-weight="800" fill="#ffffff">Aski &amp; PromptForge</text>
-      <text y="46" font-size="11.5" fill="#93c5fd">2000s ICQ AI + Prompt Studio</text>
-      <text y="64" font-size="11" fill="#7c8299">Python · LLMs · PyQt6</text>
+      <text y="0" font-size="10.5" font-weight="700" fill="#8b7cf6">03 · E2EE / APPSEC</text>
+      <text y="24" font-size="18" font-weight="800" fill="#ffffff">NoI::Null &amp; SecDeck</text>
+      <text y="46" font-size="11.5" fill="#c4bcff">Zero-knowledge E2EE + AppSec</text>
+      <text y="64" font-size="11" fill="#7c8299">Go · Wails · XChaCha20 · OWASP</text>
     </g>
   </g>
 

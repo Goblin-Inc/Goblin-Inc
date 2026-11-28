@@ -15,6 +15,7 @@
 
 | Domain | Project | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
+| **`E2EE · APPSEC`** | [**NoI::Null**](https://github.com/Goblin-Inc/NoI-Null) · [Releases](https://github.com/Goblin-Inc/NoI-Null/releases) | `Go` · `Wails v2` · `XChaCha20` | Zero-knowledge E2EE anonymous messenger (Linux & Windows): `Argon2id` vault, cryptographic `root` capabilities, zero-setup RAM-only auto-relay + `LAN` host, E2EE files (SHA-256), TTL burn & live X-Ray wire inspector |
 | **`APPSEC · HUB`** | [**SecDeck**](https://github.com/Goblin-Inc/SecDeck) | `Python` · `FastAPI` · `WebView` | Zero-cloud native Cybersecurity & AppSec desktop hub (Linux & Windows): NetRadar, OWASP CodeAudit, AI Log Sanitizer, HostAudit, WebProbe, CryptoDeck & SHA-256 `Inspect-Before-Run` GitHub plugins |
 | **`WEB · CANVAS`** | [**Project Atlas**](https://github.com/Goblin-Inc/Project-Atlas) · [Live Demo](https://goblin-inc.github.io/Project-Atlas/) | `JS` · `HTML5 Canvas` · `Python` | Interactive 60 FPS constellation map of any local folder or GitHub repo: golden dependency rays, 4 lenses (Blast Radius, Health, Route), `Ctrl+K` teleport & vector SVG export |
 | **`PRIVACY · WEB`** | [**SubGuard**](https://github.com/Goblin-Inc/SubGuard) · [Live Demo](https://goblin-inc.github.io/SubGuard/) | `Vanilla JS` · `PWA` · `CSP` | 100% client-side, zero-upload subscription & money-leak X-ray (CSV/PDF/Ctrl+V): price-hike & trial-trap radar, cancellation simulator, .ics reminders & PNG/SVG receipt export |
@@ -29,10 +30,10 @@
 ---
 
 ### `02 //` Different Worlds, Different Aesthetics
-> Every project gets its own visual language — from 60 FPS cosmic graphs and C++ Wayland terminals to retro 2000s ICQ AI and RPG game systems.
+> Every project gets its own visual language — from 60 FPS cosmic graphs and C++ Wayland terminals to zero-knowledge E2EE messengers and RPG game systems.
 
 <p align="center">
-  <img src="assets/worlds-showcase.svg" alt="Different Worlds Showcase — Cosmos, Systems, Retro AI, RPG GameDev" width="100%" />
+  <img src="assets/worlds-showcase.svg" alt="Different Worlds Showcase — Cosmos, Systems, E2EE AppSec, RPG GameDev" width="100%" />
 </p>
 
 ---
@@ -40,20 +41,21 @@
 ### `03 //` Core Stack & Focus
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Go-Wails_v2-00ADD8?style=flat-square&logo=go&logoColor=white&labelColor=0f121a" alt="Go" />
   <img src="https://img.shields.io/badge/Python-3.12-74c7ec?style=flat-square&logo=python&logoColor=white&labelColor=0f121a" alt="Python" />
   <img src="https://img.shields.io/badge/C++-17-e63946?style=flat-square&logo=cplusplus&logoColor=white&labelColor=0f121a" alt="C++" />
   <img src="https://img.shields.io/badge/Rust-Tauri_v2-fab387?style=flat-square&logo=rust&logoColor=white&labelColor=0f121a" alt="Rust" />
   <img src="https://img.shields.io/badge/JavaScript-Canvas_2D-facc15?style=flat-square&logo=javascript&logoColor=black&labelColor=0f121a" alt="JS" />
   <img src="https://img.shields.io/badge/Java-Forge_1.20.1-52b788?style=flat-square&logo=openjdk&logoColor=white&labelColor=0f121a" alt="Java" />
-  <img src="https://img.shields.io/badge/Lua-AwesomeWM-b4befe?style=flat-square&logo=lua&logoColor=white&labelColor=0f121a" alt="Lua" />
-  <img src="https://img.shields.io/badge/Linux-Parrot_·_Niri-2dd4bf?style=flat-square&logo=linux&logoColor=white&labelColor=0f121a" alt="Linux" />
+  <img src="https://img.shields.io/badge/Lua-Hyprland-b4befe?style=flat-square&logo=lua&logoColor=white&labelColor=0f121a" alt="Lua" />
+  <img src="https://img.shields.io/badge/Linux-Omarchy_·_Hyprland-2dd4bf?style=flat-square&logo=linux&logoColor=white&labelColor=0f121a" alt="Linux" />
 </p>
 
 ```text
-├── Systems & Native   C++17 · Rust · GLFW/OpenGL · shared libraries (.so) · POSIX/PTY
-├── Web & Visuals      Vanilla ES Modules · HTML5 Canvas 2D · SVG · Static Code Analysis
-├── Desktop & AI       Python 3 · PyQt6/PySide6 · Tauri v2 · AI Agent Workflows · OCR
-└── Linux & Craft      Parrot OS · Niri (Wayland) · AwesomeWM (Lua) · CLI & Net Tooling
+├── AppSec & Crypto    Go · XChaCha20-Poly1305 · Ed25519 · Argon2id · HKDF · OWASP · Threat Modeling
+├── Systems & Native   C++17 · Rust · Go · GLFW/OpenGL · shared libraries (.so) · POSIX/PTY
+├── Desktop & Visuals  Wails v2 · Tauri v2 · PyQt6/PySide6 · Vanilla ES · HTML5 Canvas 2D · SVG
+└── Linux & Craft      Arch / Omarchy (Hyprland) · Parrot OS (Niri) · QML Shell Plugins · CLI Tooling
 ```
 
 ---

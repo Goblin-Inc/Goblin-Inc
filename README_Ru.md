@@ -16,6 +16,7 @@
 
 | Направление | Проект | Стек | Что внутри |
 | :--- | :--- | :--- | :--- |
+| **`E2EE · APPSEC`** | [**NoI::Null**](https://github.com/Goblin-Inc/NoI-Null) · [Релизы](https://github.com/Goblin-Inc/NoI-Null/releases) | `Go` · `Wails v2` · `XChaCha20` | Анонимный zero-knowledge E2EE-мессенджер (Linux и Windows): `Argon2id` vault, криптоправа `root`, встроенный RAM-only авто-relay + `LAN` хост, E2EE-файлы (SHA-256), TTL-сообщения и живой X-Ray инспектор трафика |
 | **`APPSEC · HUB`** | [**SecDeck**](https://github.com/Goblin-Inc/SecDeck) | `Python` · `FastAPI` · `WebView` | 100% локальный десктопный комбайн по ИБ и AppSec (Linux и Windows): NetRadar, OWASP CodeAudit, AI Log Sanitizer, HostAudit, WebProbe, CryptoDeck и плагины из GitHub с карантином и SHA-256 |
 | **`WEB · CANVAS`** | [**Project Atlas**](https://github.com/Goblin-Inc/Project-Atlas) · [Живая демка](https://goblin-inc.github.io/Project-Atlas/) | `JS` · `HTML5 Canvas` · `Python` | Интерактивная 60 FPS вселенная кода для локальных папок и GitHub-репо: золотые лучи зависимостей, 4 линзы (Blast Radius, Здоровье, Маршрут), `Ctrl+K` телепорт и экспорт SVG |
 | **`PRIVACY · WEB`** | [**SubGuard**](https://github.com/Goblin-Inc/SubGuard) · [Live Demo](https://goblin-inc.github.io/SubGuard/) | `Vanilla JS` · `PWA` · `CSP` | 100% локальный zero-upload детектор скрытых подписок и утечек (`CSV`/`PDF`/`Ctrl+V`): радар подорожаний и триал-ловушек, симулятор отмены, `.ics`-напоминания и экспорт чека в PNG/SVG |
@@ -30,10 +31,10 @@
 ---
 
 ### `02 //` Разные миры — разные стили
-> Каждый проект получает собственный визуальный язык: от 60 FPS космических графов и C++ Wayland-терминалов до ретро-ICQ 2000-х и RPG-механик.
+> Каждый проект получает собственный визуальный язык: от 60 FPS космических графов и C++ Wayland-терминалов до zero-knowledge E2EE-мессенджеров и RPG-механик.
 
 <p align="center">
-  <img src="assets/worlds-showcase.svg" alt="Разные миры — Космос, Системка, Ретро AI, RPG" width="100%" />
+  <img src="assets/worlds-showcase.svg" alt="Разные миры — Космос, Системка, E2EE AppSec, RPG" width="100%" />
 </p>
 
 ---
@@ -41,20 +42,21 @@
 ### `03 //` Основной стек и фокус
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Go-Wails_v2-00ADD8?style=flat-square&logo=go&logoColor=white&labelColor=0f121a" alt="Go" />
   <img src="https://img.shields.io/badge/Python-3.12-74c7ec?style=flat-square&logo=python&logoColor=white&labelColor=0f121a" alt="Python" />
   <img src="https://img.shields.io/badge/C++-17-e63946?style=flat-square&logo=cplusplus&logoColor=white&labelColor=0f121a" alt="C++" />
   <img src="https://img.shields.io/badge/Rust-Tauri_v2-fab387?style=flat-square&logo=rust&logoColor=white&labelColor=0f121a" alt="Rust" />
   <img src="https://img.shields.io/badge/JavaScript-Canvas_2D-facc15?style=flat-square&logo=javascript&logoColor=black&labelColor=0f121a" alt="JS" />
   <img src="https://img.shields.io/badge/Java-Forge_1.20.1-52b788?style=flat-square&logo=openjdk&logoColor=white&labelColor=0f121a" alt="Java" />
-  <img src="https://img.shields.io/badge/Lua-AwesomeWM-b4befe?style=flat-square&logo=lua&logoColor=white&labelColor=0f121a" alt="Lua" />
-  <img src="https://img.shields.io/badge/Linux-Parrot_·_Niri-2dd4bf?style=flat-square&logo=linux&logoColor=white&labelColor=0f121a" alt="Linux" />
+  <img src="https://img.shields.io/badge/Lua-Hyprland-b4befe?style=flat-square&logo=lua&logoColor=white&labelColor=0f121a" alt="Lua" />
+  <img src="https://img.shields.io/badge/Linux-Omarchy_·_Hyprland-2dd4bf?style=flat-square&logo=linux&logoColor=white&labelColor=0f121a" alt="Linux" />
 </p>
 
 ```text
-├── Системка и Натив   C++17 · Rust · GLFW/OpenGL · shared-библиотеки (.so) · POSIX/PTY
-├── Веб и Визуал       Vanilla ES Modules · HTML5 Canvas 2D · SVG · Статический анализ кода
-├── Десктоп и AI       Python 3 · PyQt6/PySide6 · Tauri v2 · AI-агенты · OCR
-└── Linux и Среда      Parrot OS · Niri (Wayland) · AwesomeWM (Lua) · CLI и сетевые тулзы
+├── AppSec и Крипта    Go · XChaCha20-Poly1305 · Ed25519 · Argon2id · HKDF · OWASP · Threat Modeling
+├── Системка и Натив   C++17 · Rust · Go · GLFW/OpenGL · shared-библиотеки (.so) · POSIX/PTY
+├── Десктоп и Визуал   Wails v2 · Tauri v2 · PyQt6/PySide6 · Vanilla ES · HTML5 Canvas 2D · SVG
+└── Linux и Среда      Arch / Omarchy (Hyprland) · Parrot OS (Niri) · QML-плагины · CLI-тулзы
 ```
 
 ---
