@@ -16,6 +16,7 @@
 
 | Направление | Проект | Стек | Что внутри |
 | :--- | :--- | :--- | :--- |
+| **`LINUX · OS`** | [**IbashoOS**](https://github.com/Goblin-Inc/IbashoOS) · [Релизы](https://github.com/Goblin-Inc/IbashoOS/releases) | `C11` · `Arch` · `Hyprland` | Спокойный дистрибутив на базе Arch Linux (`v0.2.0-komorebi`) в японской эстетике ваби-саби: графический UEFI LiveCD в RAM, C11-утилиты (`ibasho-hw` с защитой Maxwell/Pascal + `ibasho-ctl` с Timeshift), безопасный дуалбут с Windows и единая среда QuickShell (90 автотестов) |
 | **`E2EE · APPSEC`** | [**NoI::Null**](https://github.com/Goblin-Inc/NoI-Null) · [Релизы](https://github.com/Goblin-Inc/NoI-Null/releases) | `Go` · `Wails v2` · `XChaCha20` | Анонимный zero-knowledge E2EE-мессенджер (Linux и Windows): `Argon2id` vault, криптоправа `root`, встроенный RAM-only авто-relay + `LAN` хост, E2EE-файлы (SHA-256), TTL-сообщения и живой X-Ray инспектор трафика |
 | **`APPSEC · HUB`** | [**SecDeck**](https://github.com/Goblin-Inc/SecDeck) | `Python` · `FastAPI` · `WebView` | 100% локальный десктопный комбайн по ИБ и AppSec (Linux и Windows): NetRadar, OWASP CodeAudit, AI Log Sanitizer, HostAudit, WebProbe, CryptoDeck и плагины из GitHub с карантином и SHA-256 |
 | **`WEB · CANVAS`** | [**Project Atlas**](https://github.com/Goblin-Inc/Project-Atlas) · [Живая демка](https://goblin-inc.github.io/Project-Atlas/) | `JS` · `HTML5 Canvas` · `Python` | Интерактивная 60 FPS вселенная кода для локальных папок и GitHub-репо: золотые лучи зависимостей, 4 линзы (Blast Radius, Здоровье, Маршрут), `Ctrl+K` телепорт и экспорт SVG |

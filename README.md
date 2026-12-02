@@ -15,6 +15,7 @@
 
 | Domain | Project | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
+| **`LINUX · OS`** | [**IbashoOS**](https://github.com/Goblin-Inc/IbashoOS) · [Releases](https://github.com/Goblin-Inc/IbashoOS/releases) | `C11` · `Arch` · `Hyprland` | Calm Wabi-Sabi Arch-based Linux distro (`v0.2.0-komorebi`): RAM-resident UEFI LiveCD, C11 hardware/GPU planner (`ibasho-hw` + Maxwell/Pascal guard), safe Timeshift rollback (`ibasho-ctl`), Windows dual-boot guards & unified QuickShell desktop (90 tests) |
 | **`E2EE · APPSEC`** | [**NoI::Null**](https://github.com/Goblin-Inc/NoI-Null) · [Releases](https://github.com/Goblin-Inc/NoI-Null/releases) | `Go` · `Wails v2` · `XChaCha20` | Zero-knowledge E2EE anonymous messenger (Linux & Windows): `Argon2id` vault, cryptographic `root` capabilities, zero-setup RAM-only auto-relay + `LAN` host, E2EE files (SHA-256), TTL burn & live X-Ray wire inspector |
 | **`APPSEC · HUB`** | [**SecDeck**](https://github.com/Goblin-Inc/SecDeck) | `Python` · `FastAPI` · `WebView` | Zero-cloud native Cybersecurity & AppSec desktop hub (Linux & Windows): NetRadar, OWASP CodeAudit, AI Log Sanitizer, HostAudit, WebProbe, CryptoDeck & SHA-256 `Inspect-Before-Run` GitHub plugins |
 | **`WEB · CANVAS`** | [**Project Atlas**](https://github.com/Goblin-Inc/Project-Atlas) · [Live Demo](https://goblin-inc.github.io/Project-Atlas/) | `JS` · `HTML5 Canvas` · `Python` | Interactive 60 FPS constellation map of any local folder or GitHub repo: golden dependency rays, 4 lenses (Blast Radius, Health, Route), `Ctrl+K` teleport & vector SVG export |
